@@ -9,7 +9,7 @@ public class Main {
             System.out.println("1. Executar Validações Manuais (Seção 5 e Seção 3.1)");
             System.out.println("2. Gerar Tabela das 25 Combinações (Carga 1 e Carga 2)");
             System.out.println("3. Teste de Sensibilidade de Quantum (RR/RR)");
-            System.out.println("4. Modo Demonstração Interativo (Para Apresentação)");
+            System.out.println("4. Modo Demonstração Interativo");
             System.out.println("0. Sair");
             System.out.print("Escolha: ");
 
